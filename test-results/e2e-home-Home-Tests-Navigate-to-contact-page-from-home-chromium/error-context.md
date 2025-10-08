@@ -1,0 +1,52 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - link "Jupiter Toys" [ref=e5] [cursor=pointer]:
+      - /url: "#"
+      - img [ref=e6] [cursor=pointer]
+      - text: Jupiter Toys
+    - generic:
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: "#/home"
+            - text: Home
+        - listitem [ref=e11]:
+          - link "Shop" [ref=e12] [cursor=pointer]:
+            - /url: "#/shop"
+            - text: Shop
+        - listitem [ref=e14]:
+          - link "Contact" [active] [ref=e15] [cursor=pointer]:
+            - /url: "#/contact"
+            - text: Contact
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - link "Login" [ref=e20] [cursor=pointer]:
+            - /url: ""
+            - text: Login
+        - listitem [ref=e22]:
+          - link "Cart (0)" [ref=e23] [cursor=pointer]:
+            - /url: "#/cart"
+            - text: Cart (
+            - generic [ref=e25] [cursor=pointer]: "0"
+            - text: )
+  - generic [ref=e28]:
+    - generic [ref=e29]:
+      - heading "Jupiter Toys" [level=1] [ref=e30]
+      - paragraph [ref=e31]:
+        - generic [ref=e32]: toys, games, puzzles, art and craft, novelties, teddy bears, bicycles, kites, models, sports, gifts...
+      - paragraph [ref=e33]:
+        - link "Start Shopping »" [ref=e34] [cursor=pointer]:
+          - /url: "#/shop"
+    - generic [ref=e36]:
+      - paragraph [ref=e37]:
+        - text: Welcome to Jupiter Toys, a magical world for
+        - strong [ref=e38]: good
+        - text: girls and boys.
+      - paragraph [ref=e39]: Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+  - separator [ref=e40]
+  - contentinfo [ref=e41]:
+    - paragraph [ref=e42]: © Jupiter Toys 2025
+```

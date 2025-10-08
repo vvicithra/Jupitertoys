@@ -4,9 +4,9 @@ export class HomePage extends BasePage {
   constructor(page: Page) {
     super(page);
   }
-
   async navigate() {
     await this.page.goto('https://jupiter.cloud.planittesting.com/#/');
+    return this.page.url();
   }
 
   async clickContactLink() {

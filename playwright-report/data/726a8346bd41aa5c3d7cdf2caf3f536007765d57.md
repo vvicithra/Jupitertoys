@@ -1,0 +1,103 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e4]:
+    - link "Jupiter Toys" [ref=e5] [cursor=pointer]:
+      - /url: "#"
+      - img [ref=e6] [cursor=pointer]
+      - text: Jupiter Toys
+    - generic:
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: "#/home"
+            - text: Home
+        - listitem [ref=e11]:
+          - link "Shop" [ref=e12] [cursor=pointer]:
+            - /url: "#/shop"
+            - text: Shop
+        - listitem [ref=e14]:
+          - link "Contact" [ref=e15] [cursor=pointer]:
+            - /url: "#/contact"
+            - text: Contact
+      - list [ref=e17]:
+        - listitem [ref=e18]:
+          - link "Login" [ref=e20] [cursor=pointer]:
+            - /url: ""
+            - text: Login
+        - listitem [ref=e22]:
+          - link "Cart (2)" [ref=e23] [cursor=pointer]:
+            - /url: "#/cart"
+            - text: Cart (
+            - generic [ref=e25] [cursor=pointer]: "2"
+            - text: )
+  - list [ref=e28]:
+    - listitem [ref=e29]:
+      - generic [ref=e30]:
+        - heading "Teddy Bear" [level=4] [ref=e31]
+        - img [ref=e32]
+        - paragraph [ref=e33]:
+          - generic [ref=e34]: $12.99
+          - link "Buy" [ref=e35] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e36]:
+      - generic [ref=e37]:
+        - heading "Stuffed Frog" [level=4] [ref=e38]
+        - img [ref=e39]
+        - paragraph [ref=e40]:
+          - generic [ref=e41]: $10.99
+          - link "Buy" [active] [ref=e42] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e43]:
+      - generic [ref=e44]:
+        - heading "Handmade Doll" [level=4] [ref=e45]
+        - img [ref=e46]
+        - paragraph [ref=e47]:
+          - generic [ref=e48]: $10.99
+          - link "Buy" [ref=e49] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e50]:
+      - generic [ref=e51]:
+        - heading "Fluffy Bunny" [level=4] [ref=e52]
+        - img [ref=e53]
+        - paragraph [ref=e54]:
+          - generic [ref=e55]: $9.99
+          - link "Buy" [ref=e56] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e57]:
+      - generic [ref=e58]:
+        - heading "Smiley Bear" [level=4] [ref=e59]
+        - img [ref=e60]
+        - paragraph [ref=e61]:
+          - generic [ref=e62]: $14.99
+          - link "Buy" [ref=e63] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e64]:
+      - generic [ref=e65]:
+        - heading "Funny Cow" [level=4] [ref=e66]
+        - img [ref=e67]
+        - paragraph [ref=e68]:
+          - generic [ref=e69]: $10.99
+          - link "Buy" [ref=e70] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e71]:
+      - generic [ref=e72]:
+        - heading "Valentine Bear" [level=4] [ref=e73]
+        - img [ref=e74]
+        - paragraph [ref=e75]:
+          - generic [ref=e76]: $14.99
+          - link "Buy" [ref=e77] [cursor=pointer]:
+            - /url: ""
+    - listitem [ref=e78]:
+      - generic [ref=e79]:
+        - heading "Smiley Face" [level=4] [ref=e80]
+        - img [ref=e81]
+        - paragraph [ref=e82]:
+          - generic [ref=e83]: $9.99
+          - link "Buy" [ref=e84] [cursor=pointer]:
+            - /url: ""
+  - separator [ref=e85]
+  - contentinfo [ref=e86]:
+    - paragraph [ref=e87]: © Jupiter Toys 2025
+```
